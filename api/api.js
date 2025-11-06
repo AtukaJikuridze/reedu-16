@@ -1,9 +1,8 @@
 const { Router } = require("express");
-const productsRouter = require("./products/products.route");
-
+const ordersRouter = require("./orders/orders.route");
 const apiRouter = Router();
 
-apiRouter.use("/products", productsRouter);
+apiRouter.use("/orders", ordersRouter);
 
 apiRouter.get("/", (req, res) => {
   res.json("This is '/' api router");

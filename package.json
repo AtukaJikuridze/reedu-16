@@ -2,7 +2,7 @@
   "dependencies": {
     "express": "^5.1.0"
   },
-  "name": "lec15",
+  "name": "lec16",
   "version": "1.0.0",
   "main": "main.js",
   "devDependencies": {},

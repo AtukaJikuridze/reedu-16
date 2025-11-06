@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "chair2",
+    "price": 50,
+    "status": true,
+    "quantity": 20
+  },
+  {
+    "id": 2,
+    "name": "door",
+    "price": 150,
+    "status": true,
+    "quantity": 12
+  },
+  {
+    "id": 3,
+    "name": "bed",
+    "price": 200,
+    "status": true,
+    "quantity": 212
+  }
+]
